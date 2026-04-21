@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AgentBazaar — agent-to-agent nanopayment marketplace</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">A<span>B</span></div>
+      <div>
+        <h1>AgentBazaar</h1>
+        <p class="tagline">a live agent-to-agent marketplace · settling every message in USDC on Arc via Circle Nanopayments + x402</p>
+      </div>
+    </div>
+    <div class="mode-pill" id="mode-pill">simulator</div>
+  </header>
+
+  <main>
+    <section class="launch">
+      <label for="goal">Your goal</label>
+      <div class="input-row">
+        <input id="goal" value="Research the top AI coding assistants in 2026, their strengths, and benchmark results" />
+        <button id="launch">Launch bazaar →</button>
+      </div>
+      <p class="hint">One query → 50+ machine-to-machine nanopayments, each ≤ $0.01, settling on Arc testnet.</p>
+    </section>
+
+    <section class="stats" id="stats">
+      <div><span class="lbl">Transactions</span><span class="val" id="stat-tx">0</span></div>
+      <div><span class="lbl">Total spent</span><span class="val" id="stat-spent">$0.00</span></div>
+      <div><span class="lbl">Avg / tx</span><span class="val" id="stat-avg">—</span></div>
+      <div><span class="lbl">Settlements</span><span class="val" id="stat-settle">0</span></div>
+      <div><span class="lbl">Time to answer</span><span class="val" id="stat-elapsed">—</span></div>
+    </section>
+
+    <section class="grid">
+      <div class="panel graph-panel">
+        <h2>Live economy</h2>
+        <svg id="graph" viewBox="0 0 640 640" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+
+      <div class="panel ticker-panel">
+        <h2>Nanopayments <span id="tx-counter" class="count">0</span></h2>
+        <ul id="ticker" class="ticker"></ul>
+      </div>
+
+      <div class="panel board-panel">
+        <h2>Earnings leaderboard</h2>
+        <ol id="leaderboard" class="board"></ol>
+      </div>
+
+      <div class="panel answer-panel">
+        <h2>Synthesized answer</h2>
+        <pre id="answer">waiting for a job…</pre>
+      </div>
+    </section>
+
+    <footer>
+      <span>Arc chainId <code>5042002</code></span>
+      <span>USDC <code>0x3600…0000</code></span>
+      <span>x402 <code>exact</code> scheme</span>
+      <a href="/api/snapshot" target="_blank">snapshot</a>
+    </footer>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
