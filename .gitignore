@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.~lock.*#
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# build / coverage
+dist/
+build/
+coverage/
+.nyc_output/
